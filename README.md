@@ -1,4 +1,6 @@
-# AARNA
+# DemoRepo
+
+## AARNA
 
 A simple, responsive women's fashion e-commerce demo built with HTML, CSS, and JavaScript.
 
