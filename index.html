@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AARNA - premium women's fashion for every style.">
+    <title>AARNA | Women's Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#home" aria-label="AARNA home">AARNA</a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#dresses">Dresses</a>
+            <a href="#tops">Tops</a>
+            <a href="#jeans">Jeans</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" id="cart-button" aria-label="Open shopping cart">
+            <span class="cart-icon" aria-hidden="true">🛍</span>
+            <span>Cart</span>
+            <span class="cart-count" id="cart-count">0</span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">New season · New you</p>
+                <h1>Discover<br>Your Style</h1>
+                <p class="hero-copy">Timeless pieces, effortless elegance, and beautiful styles made for every moment.</p>
+                <a class="primary-button" href="#products">Shop Now <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-image" role="img" aria-label="Woman wearing an elegant fashion outfit"></div>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Curated for you</p>
+                    <h2>Featured Products</h2>
+                </div>
+                <p>Thoughtfully selected styles that bring comfort and confidence to your wardrobe.</p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card" id="dresses" data-category="dresses">
+                    <div class="product-image-wrap">
+                        <span class="badge">Best seller</span>
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=85" alt="Floral summer dress" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Dresses</p>
+                        <h3>Floral Dress</h3>
+                        <div class="product-bottom">
+                            <p class="price">₹1,499</p>
+                            <button class="add-to-cart" data-id="floral-dress" data-name="Floral Dress" data-price="1499">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" id="tops" data-category="tops">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1594633313593-bab3825d0caf?auto=format&fit=crop&w=700&q=85" alt="Casual women's top" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Tops</p>
+                        <h3>Casual Top</h3>
+                        <div class="product-bottom">
+                            <p class="price">₹899</p>
+                            <button class="add-to-cart" data-id="casual-top" data-name="Casual Top" data-price="899">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" id="jeans" data-category="jeans">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=85" alt="Women's denim jeans" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Jeans</p>
+                        <h3>Denim Jeans</h3>
+                        <div class="product-bottom">
+                            <p class="price">₹1,799</p>
+                            <button class="add-to-cart" data-id="denim-jeans" data-name="Denim Jeans" data-price="1799">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="dresses">
+                    <div class="product-image-wrap">
+                        <span class="badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=700&q=85" alt="Elegant party wear dress" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Dresses</p>
+                        <h3>Party Wear Dress</h3>
+                        <div class="product-bottom">
+                            <p class="price">₹2,499</p>
+                            <button class="add-to-cart" data-id="party-dress" data-name="Party Wear Dress" data-price="2499">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="tops">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=700&q=85" alt="Pink Indian kurti" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Tops</p>
+                        <h3>Pink Kurti</h3>
+                        <div class="product-bottom">
+                            <p class="price">₹1,299</p>
+                            <button class="add-to-cart" data-id="pink-kurti" data-name="Pink Kurti" data-price="1299">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="dresses">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=700&q=85" alt="Light summer skirt" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skirts</p>
+                        <h3>Summer Skirt</h3>
+                        <div class="product-bottom">
+                            <p class="price">₹999</p>
+                            <button class="add-to-cart" data-id="summer-skirt" data-name="Summer Skirt" data-price="999">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-brand">
+            <a class="logo footer-logo" href="#home">AARNA</a>
+            <h2>Style that feels like you.</h2>
+            <p>Beautiful fashion for everyday moments and unforgettable celebrations.</p>
+        </div>
+        <div>
+            <h3>About Us</h3>
+            <p>AARNA brings together timeless design, thoughtful quality, and effortless comfort.</p>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>Email: <a href="mailto:hello@aarna.example">hello@aarna.example</a></p>
+            <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+            <p><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></p>
+        </div>
+        <p class="copyright">© <span id="year"></span> AARNA. All rights reserved.</p>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title" aria-hidden="true">
+        <div class="cart-header">
+            <h2 id="cart-title">Your Cart</h2>
+            <button class="close-cart" id="close-cart" aria-label="Close shopping cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cart-total">₹0</strong>
+            </div>
+            <button class="checkout-button" id="checkout-button">Proceed to Checkout</button>
+            <p class="checkout-note">Demo only — no payment will be taken.</p>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Product added to cart</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
